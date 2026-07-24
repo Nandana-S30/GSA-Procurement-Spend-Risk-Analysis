@@ -1,4 +1,4 @@
-# GSA Procurement Spend & Risk Analysis
+  # GSA Procurement Spend & Risk Analysis
 
 ## Dashboard
 
@@ -75,7 +75,7 @@ Large organizations process millions of transactions every year. No team can man
 | `monthly_spend_trend.csv` | Monthly spend totals |
 | `top_vendors_summary.csv` | Top 20 vendors by total spend |
 | `department_summary.csv` | Spend totals by department |
-| `procurement_dashboard.pbix` | Power BI dashboard file |
+| `procurement_analysis.pbix` | Power BI dashboard file |
 | `procurement_dashboard.png` | Dashboard screenshot |
 
 ## Limitations
